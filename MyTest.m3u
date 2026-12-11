@@ -51,6 +51,14 @@ http://cdn5.163189.xyz/163189/ch5
 http://cdn5.163189.xyz/163189/ch8
 #EXTINF:-1 tvg-name="CHU" tvg-id="" tvg-country="新加坡" tvg-language="国語" tvg-logo="" group-title="星马",CHU
 http://cdn5.163189.xyz/163189/chu
+#EXTINF:-1 tvg-name="AOD" group-title="星马",Astro AOD
+http://cdn5.163189.xyz/163189/aod
+#EXTINF:-1 tvg-name="AEC" group-title="星马",Astro AEC
+http://cdn5.163189.xyz/163189/aec
+#EXTINF:-1 tvg-name="QJ" group-title="星马",Astro QJ
+http://cdn5.163189.xyz/163189/qj
+#EXTINF:-1 tvg-name="HUA HEE DAI" group-title="星马",Astro欢喜台
+http://cdn5.163189.xyz/163189/hxt
 
 #EXTINF:-1 tvg-logo="https://epg.pw/media/images/channel/2024/01/14/large/20240114132000365190_44.png" group-title="China",大湾区卫视
 https://t.freetv.fun/live/da-wan-qu-wei-shi-5.m3u8
@@ -242,14 +250,6 @@ https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
 #https://iptv.707626.xyz/ch/68527adcbbc4f6f0c815314a24d71aaf/master.m3u8
 ##EXTINF:-1 tvg-id="美亞電影台" tvg-name="美亞電影台" tvg-logo="https://raw.githubusercontent.com/freeview-gif/TV-Logo/main/Meiya_logo.png" group-title="Movie",美亞電影台
 #https://smt2.1678520.xyz/smt3.2.1.php?id=meiyamovie_twn
-#EXTINF:-1 tvg-name="AOD" group-title="mytv",Astro AOD
-http://cdn5.163189.xyz/163189/aod
-#EXTINF:-1 tvg-name="AEC" group-title="mytv",Astro AEC
-http://cdn5.163189.xyz/163189/aec
-#EXTINF:-1 tvg-name="QJ" group-title="mytv",Astro QJ
-http://cdn5.163189.xyz/163189/qj
-#EXTINF:-1 tvg-name="HUA HEE DAI" group-title="mytv",Astro欢喜台
-http://cdn5.163189.xyz/163189/hxt
 #EXTINF:-1 tvg-logo="https://epg.pw/media/images/channel/2023/07/20/large/20230720204146046493_74.png" group-title="Movie",CHC动作电影
 http://198.204.228.26/live/chcdz.m3u8
 #EXTINF:-1 tvg-logo="https://epg.pw/media/images/channel/2023/07/20/large/20230720204118595367_23.png" group-title="Movie",CHC家庭影院
@@ -356,5 +356,3 @@ https://lbds.us.ci/21059585
 https://lbds.us.ci/11336719
 ##EXTINF:-1 tvg-logo="https://www.xn#rgv465a.top/tvlogo/猫和老鼠.png" group-title="Movie",猫和老鼠
 #http://cdn.jdshipin.com:8880/huya.php?id=11352879
-
-
